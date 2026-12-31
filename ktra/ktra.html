@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thời Gian Biểu</title>
+    <style>
+        /* Cài đặt tổng thể */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #eef5fb;
+            margin: 0;
+            padding: 20px;
+        }
+        .schedule-container {
+            width: 90%;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 25px;
+            border: 2px solid #b4cde8;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            text-align: center;
+            color: #1f3c88;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #8eaadb;
+            padding: 10px;
+        }
+        th {
+            background-color: #b3d1f0;
+            font-weight: bold;
+        }
+        td img {
+            width: 80px;
+            height: auto;
+        }
+        .center {
+            text-align: center;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        .note {
+            text-align: center;
+            margin-top: 15px;
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="schedule-container">
+    <h1>THỜI GIAN BIỂU</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>KHUNG THỜI GIAN</th>
+                <th>THỜI GIAN</th>
+                <th>CÔNG VIỆC</th>
+                <th>CHI TIẾT CÔNG VIỆC</th>
+                <th>HÌNH ẢNH MÔ TẢ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- BUỔI SÁNG -->
+            <tr>
+                <td rowspan="5" class="bold">BUỔI SÁNG</td>
+                <td>06h00 - 06h30</td>
+                <td>Thức dậy</td>
+                <td>- Gấp chăn màn<br>- Đánh răng rửa mặt</td>
+                <td><img src="https://chumy.vn/wp-content/uploads/2022/03/bat-mi-bi-quyet-de-co-mot-giac-ngu-ngon.jpg" alt="Thức dậy"></td>
+            </tr>
+            <tr>
+                <td>06h30 - 07h00</td>
+                <td>Vệ sinh cá nhân</td>
+                <td>- Chải đầu<br>- Đi vệ sinh</td>
+                <td><img src="https://i.ytimg.com/vi/poVoEGO-TDc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC3dhpuic3DF9heNkAH0OxpJCvCUg" alt="Vệ sinh cá nhân"></td>
+            </tr>
+            <tr>
+                <td>07h00 - 07h30</td>
+                <td>Ăn sáng</td>
+                <td>- Tự phục vụ ăn sáng<br>- Trông bàn ăn</td>
+                <td><img src="https://suckhoedoisong.qltns.mediacdn.vn/Images/nguyenkhanh/2021/01/20/22.2.jpg" alt="Ăn sáng"></td>
+            </tr>
+            <tr>
+                <td>07h30 - 08h00</td>
+                <td>Chuẩn bị đi học</td>
+                <td>- Mặc đồng phục<br>- Chuẩn bị cặp sách</td>
+                <td><img src="https://checkingcare.vn/wp-content/uploads/2021/08/so-di-hoc.jpg" alt="Chuẩn bị đi học"></td>
+            </tr>
+            <tr>
+                <td>08h00 - 11h00</td>
+                <td>Đến trường</td>
+                <td>- Đi học theo xe<br>- Học bài ở lớp</td>
+                <td><img src="https://images.baodantoc.vn/uploads/2021/1/18/root41/%E1%BA%A2nh%204%20(18).jpg" alt="Đến trường"></td>
+            </tr>
+
+            <!-- HỌC TẬP TẠI TRƯỜNG -->
+            <tr>
+                <td colspan="5" class="bold center">HỌC TẬP TẠI TRƯỜNG</td>
+            </tr>
+
+            <!-- BUỔI CHIỀU -->
+            <tr>
+                <td rowspan="4" class="bold">BUỔI CHIỀU</td>
+                <td>11h00 - 12h00</td>
+                <td>Di chuyển về nhà</td>
+                <td>- Ăn trưa và nghỉ ngơi</td>
+                <td><img src="https://img.magnific.com/vector-mien-phi/canh-ngoai-troi-voi-mot-ngoi-nha-va-canh-dong-hoa_1308-58838.jpg?semt=ais_hybrid&w=740&q=80" alt="Về nhà"></td>
+            </tr>
+            <tr>
+                <td>12h00 - 14h00</td>
+                <td>Nghỉ ngơi</td>
+                <td>- Ngủ trưa</td>
+                <td><img src="https://images2.thanhnien.vn/528068263637045248/2023/7/5/ngu-trua-1688544268034418560441.png" alt="Nghỉ ngơi"></td>
+            </tr>
+            <tr>
+                <td>14h00 - 17h00</td>
+                <td>Ôn bài</td>
+                <td>- Làm bài tập<br>- Đọc sách</td>
+                <td><img src="https://blog.hocthongminh.com/wp-content/uploads/2022/09/duy-tri-su-tap-trung-khi-lam-bai-tap-ve-nha.jpg" alt="Ôn bài"></td>
+            </tr>
+            <tr>
+                <td>17h00 - 18h00</td>
+                <td>Giải trí</td>
+                <td>- Chơi thể thao<br>- Giải trí nhẹ</td>
+                <td><img src="https://cdn.tgdd.vn//News/0//ngan-ngua-chan-thuong-tre-choi-the-thao-740x506.png" alt="Giải trí"></td>
+            </tr>
+
+            <!-- BUỔI TỐI -->
+            <tr>
+                <td rowspan="4" class="bold">BUỔI TỐI</td>
+                <td>18h00 - 19h00</td>
+                <td>Ăn tối</td>
+                <td>- Tự phục vụ<br>- Dọn rửa</td>
+                <td><img src="https://cdn.vntrip.vn/cam-nang/wp-content/uploads/2017/08/banh-canh-cua.png" alt="Ăn tối"></td>
+            </tr>
+            <tr>
+                <td>19h00 - 20h00</td>
+                <td>Ôn tập</td>
+                <td>- Làm bài tập còn lại</td>
+                <td><img src="https://i.ytimg.com/vi/Xq-P77KMhSI/maxresdefault.jpg" alt="Ôn tập"></td>
+            </tr>
+            <tr>
+                <td>20h00 - 21h00</td>
+                <td>Sinh hoạt cá nhân</td>
+                <td>- Vệ sinh cá nhân<br>- Chuẩn bị đi ngủ</td>
+                <td><img src="https://cafefcdn.com/thumb_w/640/203337114487263232/2024/5/1/thumb-photo-1714571698940-17145716991912121479344-1714571813612413534102-46-12-395-570-crop-1714571825509910233770.png" alt="Sinh hoạt cá nhân"></td>
+            </tr>
+            <tr>
+                <td>21h00 - 05h30</td>
+                <td>Ngủ đêm</td>
+                <td>- Nghỉ ngơi lấy sức khoẻ</td>
+                <td><img src="https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2022/10/4/di-ngu-1664877348939785054512.jpg" alt="Ngủ đêm"></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>

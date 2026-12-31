@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thẻ Giới Thiệu Cá Nhân</title>
+    <style>
+        /* Reset CSS cơ bản để loại bỏ margin, padding mặc định */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Toàn bộ trang */
+        body {
+            font-family: "Poppins", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(120deg, #89f7fe, #66a6ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        /* Khung giới thiệu */
+        .profile-card {
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            max-width: 800px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+        }
+
+        /* Ảnh đại diện */
+        .profile-img {
+            background: url("./avartar.png") center/cover no-repeat;
+            min-height: 300px;
+        }
+
+        /* Khu vực thông tin */
+        .profile-content {
+            padding: 30px;
+        }
+
+        /* Tên và nghề nghiệp */
+        .profile-header h1 {
+            font-size: 28px;
+            color: #222;
+        }
+
+        .profile-header h3 {
+            font-size: 18px;
+            font-weight: 400;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        /* Đoạn giới thiệu */
+        .profile-about {
+            margin-bottom: 20px;
+        }
+
+        /* Các nút liên kết mạng xã hội */
+        .profile-social {
+            margin: 20px 0;
+        }
+
+        .profile-social a {
+            text-decoration: none;
+            margin-right: 15px;
+            color: #fff;
+            background: #66a6ff;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .profile-social a:hover {
+            background: #89f7fe;
+            color: #333;
+        }
+
+        /* Thanh kỹ năng */
+        .skills {
+            margin-top: 20px;
+        }
+
+        .skills h4 {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .skill {
+            margin-bottom: 10px;
+        }
+
+        .skill-name {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .skill-bar {
+            height: 8px;
+            background: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .skill-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #66a6ff, #89f7fe);
+            border-radius: 5px;
+            transition: width 1s ease-in-out;
+        }
+
+        .skill-html {
+            width: 45%;
+        }
+
+        .skill-css {
+            width: 40%;
+        }
+
+        .skill-js {
+            width: 35%;
+        }
+
+        .skill-node {
+            width: 32.5%;
+        }
+
+        /* PHẦN SỞ THÍCH */
+        .hobbies {
+            margin-top: 30px;
+        }
+
+        .hobbies h4 {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .hobby-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hobby {
+            background: #f0f4ff;
+            color: #333;
+            padding: 10px 15px;
+            border-radius: 10px;
+            font-size: 14px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .hobby:hover {
+            background: #66a6ff;
+            color: #fff;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Khung card giới thiệu -->
+    <div class="profile-card">
+        <!-- Ảnh đại diện -->
+        <div class="profile-img"></div>
+
+        <!-- Nội dung bên phải -->
+        <div class="profile-content">
+            <!-- Tiêu đề -->
+            <div class="profile-header">
+                <h1>Huỳnh Trường Giang</h1>
+                <h3>Học sinh</h3>
+            </div>
+
+            <!-- Đoạn giới thiệu -->
+            <div class="profile-about">
+                <p>Xin chào! Mình là Huỳnh Trường Giang, hiện đang là học sinh và rất yêu thích tìm hiểu về lập trình web cũng như thiết kế giao diện.</p>
+            </div>
+
+            <!-- Mạng xã hội -->
+            <div class="profile-social">
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+            </div>
+
+            <!-- Kỹ năng -->
+            <div class="skills">
+                <h4>Kỹ năng</h4>
+                <div class="skill">
+                    <div class="skill-name">HTML</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill skill-html"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">CSS</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill skill-css"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill skill-js"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">Node.js</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill skill-node"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN SỞ THÍCH -->
+            <div class="hobbies">
+                <h4>Sở thích</h4>
+                <div class="hobby-list">
+                    <div class="hobby">💻 Code dự án cá nhân</div>
+                    <div class="hobby">⚽ Chơi đá banh</div>
+                    <div class="hobby">📚 Đọc sách</div>
+                    <div class="hobby">🎬 Xem phim</div>
+                    <div class="hobby">🎧 Nghe nhạc</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
